@@ -330,3 +330,4 @@
 | 328 | [Path Exists Between Two Vertices](./GeeksForGeeks/Easy/Path%20Exists%20Between%20Two%20Vertices) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/path-exists/1) | Easy | 28 Nov 2026 | 04:49 pm |
 | 329 | [Maximum Number of Items From Sale II](./LeetCode/Medium/Maximum%20Number%20of%20Items%20From%20Sale%20II) | [LeetCode](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | Medium | 28 Nov 2026 | 04:50 pm |
 | 330 | [Minimum Edges Between Two Vertices](./GeeksForGeeks/Easy/Minimum%20Edges%20Between%20Two%20Vertices) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/minimum-number-of-edges-between-two-vertices/1) | Easy | 29 Nov 2026 | 09:41 am |
+| 331 | [Process Restricted Friend Requests](./LeetCode/Hard/Process%20Restricted%20Friend%20Requests) | [LeetCode](https://leetcode.com/problems/process-restricted-friend-requests/) | Hard | 29 Nov 2026 | 09:41 am |
