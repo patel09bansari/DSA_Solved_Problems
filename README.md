@@ -333,3 +333,4 @@
 | 331 | [Process Restricted Friend Requests](./LeetCode/Hard/Process%20Restricted%20Friend%20Requests) | [LeetCode](https://leetcode.com/problems/process-restricted-friend-requests/) | Hard | 29 Nov 2026 | 09:41 am |
 | 332 | [Count Paths Between Two Vertices](./GeeksForGeeks/Medium/Count%20Paths%20Between%20Two%20Vertices) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/possible-paths-between-2-vertices-1587115620/1) | Medium | 30 Nov 2026 | 07:40 pm |
 | 333 | [Apply Discount Every n Orders](./LeetCode/Medium/Apply%20Discount%20Every%20n%20Orders) | [LeetCode](https://leetcode.com/problems/apply-discount-every-n-orders/) | Medium | 30 Nov 2026 | 07:40 pm |
+| 334 | [Undirected Graph Cycle](./GeeksForGeeks/Medium/Undirected%20Graph%20Cycle) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/detect-cycle-in-an-undirected-graph/1) | Medium | 01 Dec 2026 | 08:25 am |
