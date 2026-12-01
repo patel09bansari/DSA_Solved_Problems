@@ -1,12 +1,12 @@
 {
-  "totalSolved": 334,
+  "totalSolved": 335,
   "currentStreak": 20,
   "maxStreak": 64,
   "lastSyncDate": "2026-12-01",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 121,
-    "medium": 145,
+    "medium": 146,
     "hard": 48,
     "basic": 20
   },
@@ -344,7 +344,8 @@
     "LeetCode_Process_Restricted_Friend_Requests": true,
     "GeeksForGeeks_Count_Paths_Between_Two_Vertices": true,
     "LeetCode_Apply_Discount_Every_n_Orders": true,
-    "GeeksForGeeks_Undirected_Graph_Cycle": true
+    "GeeksForGeeks_Undirected_Graph_Cycle": true,
+    "LeetCode_Ugly_Number_III": true
   },
   "activityHistory": {
     "2026-08-04": 34,
@@ -462,9 +463,10 @@
     "2026-11-28": 2,
     "2026-11-29": 2,
     "2026-11-30": 2,
-    "2026-12-01": 1
+    "2026-12-01": 2
   },
   "todayProblems": [
-    "Undirected Graph Cycle"
+    "Undirected Graph Cycle",
+    "Ugly Number III"
   ]
 }
