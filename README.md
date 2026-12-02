@@ -335,3 +335,4 @@
 | 333 | [Apply Discount Every n Orders](./LeetCode/Medium/Apply%20Discount%20Every%20n%20Orders) | [LeetCode](https://leetcode.com/problems/apply-discount-every-n-orders/) | Medium | 30 Nov 2026 | 07:40 pm |
 | 334 | [Undirected Graph Cycle](./GeeksForGeeks/Medium/Undirected%20Graph%20Cycle) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/detect-cycle-in-an-undirected-graph/1) | Medium | 01 Dec 2026 | 08:25 am |
 | 335 | [Ugly Number III](./LeetCode/Medium/Ugly%20Number%20III) | [LeetCode](https://leetcode.com/problems/ugly-number-iii/) | Medium | 01 Dec 2026 | 08:26 am |
+| 336 | [Smallest String With Swaps](./LeetCode/Medium/Smallest%20String%20With%20Swaps) | [LeetCode](https://leetcode.com/problems/smallest-string-with-swaps/) | Medium | 02 Dec 2026 | 09:37 am |
