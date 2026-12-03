@@ -336,3 +336,4 @@
 | 334 | [Undirected Graph Cycle](./GeeksForGeeks/Medium/Undirected%20Graph%20Cycle) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/detect-cycle-in-an-undirected-graph/1) | Medium | 01 Dec 2026 | 08:25 am |
 | 335 | [Ugly Number III](./LeetCode/Medium/Ugly%20Number%20III) | [LeetCode](https://leetcode.com/problems/ugly-number-iii/) | Medium | 01 Dec 2026 | 08:26 am |
 | 336 | [Smallest String With Swaps](./LeetCode/Medium/Smallest%20String%20With%20Swaps) | [LeetCode](https://leetcode.com/problems/smallest-string-with-swaps/) | Medium | 02 Dec 2026 | 09:37 am |
+| 337 | [M-Coloring Problem](./GeeksForGeeks/Medium/M-Coloring%20Problem) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/m-coloring-problem-1587115620/1) | Medium | 03 Dec 2026 | 10:46 am |
