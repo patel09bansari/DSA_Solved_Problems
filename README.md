@@ -337,3 +337,4 @@
 | 335 | [Ugly Number III](./LeetCode/Medium/Ugly%20Number%20III) | [LeetCode](https://leetcode.com/problems/ugly-number-iii/) | Medium | 01 Dec 2026 | 08:26 am |
 | 336 | [Smallest String With Swaps](./LeetCode/Medium/Smallest%20String%20With%20Swaps) | [LeetCode](https://leetcode.com/problems/smallest-string-with-swaps/) | Medium | 02 Dec 2026 | 09:37 am |
 | 337 | [M-Coloring Problem](./GeeksForGeeks/Medium/M-Coloring%20Problem) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/m-coloring-problem-1587115620/1) | Medium | 03 Dec 2026 | 10:46 am |
+| 338 | [Sort Items by Groups Respecting Dependencies](./LeetCode/Hard/Sort%20Items%20by%20Groups%20Respecting%20Dependencies) | [LeetCode](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/) | Hard | 03 Dec 2026 | 10:47 am |
