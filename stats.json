@@ -1,12 +1,12 @@
 {
-  "totalSolved": 338,
-  "currentStreak": 22,
+  "totalSolved": 339,
+  "currentStreak": 1,
   "maxStreak": 64,
-  "lastSyncDate": "2026-12-03",
-  "todayCount": 2,
+  "lastSyncDate": "2026-12-05",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 121,
-    "medium": 148,
+    "medium": 149,
     "hard": 49,
     "basic": 20
   },
@@ -348,7 +348,8 @@
     "LeetCode_Ugly_Number_III": true,
     "LeetCode_Smallest_String_With_Swaps": true,
     "GeeksForGeeks_M-Coloring_Problem": true,
-    "LeetCode_Sort_Items_by_Groups_Respecting_Dependencies": true
+    "LeetCode_Sort_Items_by_Groups_Respecting_Dependencies": true,
+    "GeeksForGeeks_Count_Strongly_Connected_Components": true
   },
   "activityHistory": {
     "2026-08-04": 34,
@@ -468,10 +469,10 @@
     "2026-11-30": 2,
     "2026-12-01": 2,
     "2026-12-02": 1,
-    "2026-12-03": 2
+    "2026-12-03": 2,
+    "2026-12-05": 1
   },
   "todayProblems": [
-    "M-Coloring Problem",
-    "Sort Items by Groups Respecting Dependencies"
+    "Count Strongly Connected Components"
   ]
 }
