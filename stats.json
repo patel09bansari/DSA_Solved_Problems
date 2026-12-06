@@ -1,13 +1,13 @@
 {
-  "totalSolved": 340,
+  "totalSolved": 341,
   "currentStreak": 2,
   "maxStreak": 64,
   "lastSyncDate": "2026-12-06",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 121,
     "medium": 150,
-    "hard": 49,
+    "hard": 50,
     "basic": 20
   },
   "syncedProblems": {
@@ -350,7 +350,8 @@
     "GeeksForGeeks_M-Coloring_Problem": true,
     "LeetCode_Sort_Items_by_Groups_Respecting_Dependencies": true,
     "GeeksForGeeks_Count_Strongly_Connected_Components": true,
-    "GeeksForGeeks_Ancestor_Nodes_in_DAG": true
+    "GeeksForGeeks_Ancestor_Nodes_in_DAG": true,
+    "LeetCode_Valid_Arrangement_of_Pairs": true
   },
   "activityHistory": {
     "2026-08-04": 34,
@@ -472,9 +473,10 @@
     "2026-12-02": 1,
     "2026-12-03": 2,
     "2026-12-05": 1,
-    "2026-12-06": 1
+    "2026-12-06": 2
   },
   "todayProblems": [
-    "Ancestor Nodes in DAG"
+    "Ancestor Nodes in DAG",
+    "Valid Arrangement of Pairs"
   ]
 }
