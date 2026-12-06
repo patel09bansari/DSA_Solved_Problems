@@ -1,12 +1,12 @@
 {
-  "totalSolved": 339,
-  "currentStreak": 1,
+  "totalSolved": 340,
+  "currentStreak": 2,
   "maxStreak": 64,
-  "lastSyncDate": "2026-12-05",
+  "lastSyncDate": "2026-12-06",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 121,
-    "medium": 149,
+    "medium": 150,
     "hard": 49,
     "basic": 20
   },
@@ -349,7 +349,8 @@
     "LeetCode_Smallest_String_With_Swaps": true,
     "GeeksForGeeks_M-Coloring_Problem": true,
     "LeetCode_Sort_Items_by_Groups_Respecting_Dependencies": true,
-    "GeeksForGeeks_Count_Strongly_Connected_Components": true
+    "GeeksForGeeks_Count_Strongly_Connected_Components": true,
+    "GeeksForGeeks_Ancestor_Nodes_in_DAG": true
   },
   "activityHistory": {
     "2026-08-04": 34,
@@ -470,9 +471,10 @@
     "2026-12-01": 2,
     "2026-12-02": 1,
     "2026-12-03": 2,
-    "2026-12-05": 1
+    "2026-12-05": 1,
+    "2026-12-06": 1
   },
   "todayProblems": [
-    "Count Strongly Connected Components"
+    "Ancestor Nodes in DAG"
   ]
 }
