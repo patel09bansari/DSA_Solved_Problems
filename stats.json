@@ -1,12 +1,12 @@
 {
-  "totalSolved": 342,
+  "totalSolved": 343,
   "currentStreak": 3,
   "maxStreak": 64,
   "lastSyncDate": "2026-12-07",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 121,
-    "medium": 151,
+    "medium": 152,
     "hard": 50,
     "basic": 20
   },
@@ -352,7 +352,8 @@
     "GeeksForGeeks_Count_Strongly_Connected_Components": true,
     "GeeksForGeeks_Ancestor_Nodes_in_DAG": true,
     "LeetCode_Valid_Arrangement_of_Pairs": true,
-    "GeeksForGeeks_Shortest_Path_with_at_most_k_Nodes": true
+    "GeeksForGeeks_Shortest_Path_with_at_most_k_Nodes": true,
+    "LeetCode_Minimum_Number_of_Food_Buckets_to_Feed_the_Hamsters": true
   },
   "activityHistory": {
     "2026-08-04": 34,
@@ -475,9 +476,10 @@
     "2026-12-03": 2,
     "2026-12-05": 1,
     "2026-12-06": 2,
-    "2026-12-07": 1
+    "2026-12-07": 2
   },
   "todayProblems": [
-    "Shortest Path with at most k Nodes"
+    "Shortest Path with at most k Nodes",
+    "Minimum Number of Food Buckets to Feed the Hamsters"
   ]
 }
