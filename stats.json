@@ -1,12 +1,12 @@
 {
-  "totalSolved": 341,
-  "currentStreak": 2,
+  "totalSolved": 342,
+  "currentStreak": 3,
   "maxStreak": 64,
-  "lastSyncDate": "2026-12-06",
-  "todayCount": 2,
+  "lastSyncDate": "2026-12-07",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 121,
-    "medium": 150,
+    "medium": 151,
     "hard": 50,
     "basic": 20
   },
@@ -351,7 +351,8 @@
     "LeetCode_Sort_Items_by_Groups_Respecting_Dependencies": true,
     "GeeksForGeeks_Count_Strongly_Connected_Components": true,
     "GeeksForGeeks_Ancestor_Nodes_in_DAG": true,
-    "LeetCode_Valid_Arrangement_of_Pairs": true
+    "LeetCode_Valid_Arrangement_of_Pairs": true,
+    "GeeksForGeeks_Shortest_Path_with_at_most_k_Nodes": true
   },
   "activityHistory": {
     "2026-08-04": 34,
@@ -473,10 +474,10 @@
     "2026-12-02": 1,
     "2026-12-03": 2,
     "2026-12-05": 1,
-    "2026-12-06": 2
+    "2026-12-06": 2,
+    "2026-12-07": 1
   },
   "todayProblems": [
-    "Ancestor Nodes in DAG",
-    "Valid Arrangement of Pairs"
+    "Shortest Path with at most k Nodes"
   ]
 }

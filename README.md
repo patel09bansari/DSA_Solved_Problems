@@ -341,3 +341,4 @@
 | 339 | [Count Strongly Connected Components](./GeeksForGeeks/Medium/Count%20Strongly%20Connected%20Components) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/strongly-connected-components-kosarajus-algo/1) | Medium | 05 Dec 2026 | 08:15 am |
 | 340 | [Ancestor Nodes in DAG](./GeeksForGeeks/Medium/Ancestor%20Nodes%20in%20DAG) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/ancestor-nodes-in-dag/1) | Medium | 06 Dec 2026 | 09:15 am |
 | 341 | [Valid Arrangement of Pairs](./LeetCode/Hard/Valid%20Arrangement%20of%20Pairs) | [LeetCode](https://leetcode.com/problems/valid-arrangement-of-pairs/) | Hard | 06 Dec 2026 | 09:16 am |
+| 342 | [Shortest Path with at most k Nodes](./GeeksForGeeks/Medium/Shortest%20Path%20with%20at%20most%20k%20Nodes) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/shortest-path-with-at-most-k-nodes/1) | Medium | 07 Dec 2026 | 09:36 am |
