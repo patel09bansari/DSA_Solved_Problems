@@ -344,3 +344,4 @@
 | 342 | [Shortest Path with at most k Nodes](./GeeksForGeeks/Medium/Shortest%20Path%20with%20at%20most%20k%20Nodes) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/shortest-path-with-at-most-k-nodes/1) | Medium | 07 Dec 2026 | 09:36 am |
 | 343 | [Minimum Number of Food Buckets to Feed the Hamsters](./LeetCode/Medium/Minimum%20Number%20of%20Food%20Buckets%20to%20Feed%20the%20Hamsters) | [LeetCode](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium | 07 Dec 2026 | 09:37 am |
 | 344 | [Minimum Spanning Tree](./GeeksForGeeks/Medium/Minimum%20Spanning%20Tree) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/minimum-spanning-tree/1) | Medium | 08 Dec 2026 | 11:08 am |
+| 345 | [Minimum Average Difference](./LeetCode/Medium/Minimum%20Average%20Difference) | [LeetCode](https://leetcode.com/problems/minimum-average-difference/) | Medium | 08 Dec 2026 | 11:08 am |
