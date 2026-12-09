@@ -1,13 +1,13 @@
 {
-  "totalSolved": 345,
-  "currentStreak": 4,
+  "totalSolved": 346,
+  "currentStreak": 5,
   "maxStreak": 64,
-  "lastSyncDate": "2026-12-08",
-  "todayCount": 2,
+  "lastSyncDate": "2026-12-09",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 121,
     "medium": 154,
-    "hard": 50,
+    "hard": 51,
     "basic": 20
   },
   "syncedProblems": {
@@ -355,7 +355,8 @@
     "GeeksForGeeks_Shortest_Path_with_at_most_k_Nodes": true,
     "LeetCode_Minimum_Number_of_Food_Buckets_to_Feed_the_Hamsters": true,
     "GeeksForGeeks_Minimum_Spanning_Tree": true,
-    "LeetCode_Minimum_Average_Difference": true
+    "LeetCode_Minimum_Average_Difference": true,
+    "GeeksForGeeks_Minimum_Weight_Cycle": true
   },
   "activityHistory": {
     "2026-08-04": 34,
@@ -479,10 +480,10 @@
     "2026-12-05": 1,
     "2026-12-06": 2,
     "2026-12-07": 2,
-    "2026-12-08": 2
+    "2026-12-08": 2,
+    "2026-12-09": 1
   },
   "todayProblems": [
-    "Minimum Spanning Tree",
-    "Minimum Average Difference"
+    "Minimum Weight Cycle"
   ]
 }
