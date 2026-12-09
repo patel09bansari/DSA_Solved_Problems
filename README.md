@@ -346,3 +346,4 @@
 | 344 | [Minimum Spanning Tree](./GeeksForGeeks/Medium/Minimum%20Spanning%20Tree) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/minimum-spanning-tree/1) | Medium | 08 Dec 2026 | 11:08 am |
 | 345 | [Minimum Average Difference](./LeetCode/Medium/Minimum%20Average%20Difference) | [LeetCode](https://leetcode.com/problems/minimum-average-difference/) | Medium | 08 Dec 2026 | 11:08 am |
 | 346 | [Minimum Weight Cycle](./GeeksForGeeks/Hard/Minimum%20Weight%20Cycle) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/minimum-weight-cycle/1) | Hard | 09 Dec 2026 | 08:57 am |
+| 347 | [Match Substring After Replacement](./LeetCode/Hard/Match%20Substring%20After%20Replacement) | [LeetCode](https://leetcode.com/problems/match-substring-after-replacement/) | Hard | 09 Dec 2026 | 08:58 am |
