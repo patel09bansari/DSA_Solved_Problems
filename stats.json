@@ -1,13 +1,13 @@
 {
-  "totalSolved": 348,
+  "totalSolved": 349,
   "currentStreak": 6,
   "maxStreak": 64,
   "lastSyncDate": "2026-12-10",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 121,
     "medium": 155,
-    "hard": 52,
+    "hard": 53,
     "basic": 20
   },
   "syncedProblems": {
@@ -358,7 +358,8 @@
     "LeetCode_Minimum_Average_Difference": true,
     "GeeksForGeeks_Minimum_Weight_Cycle": true,
     "LeetCode_Match_Substring_After_Replacement": true,
-    "LeetCode_Replace_Elements_in_an_Array": true
+    "LeetCode_Replace_Elements_in_an_Array": true,
+    "GeeksForGeeks_Shortest_Cycle": true
   },
   "activityHistory": {
     "2026-08-04": 34,
@@ -484,9 +485,10 @@
     "2026-12-07": 2,
     "2026-12-08": 2,
     "2026-12-09": 2,
-    "2026-12-10": 1
+    "2026-12-10": 2
   },
   "todayProblems": [
-    "Replace Elements in an Array"
+    "Replace Elements in an Array",
+    "Shortest Cycle"
   ]
 }
