@@ -349,3 +349,4 @@
 | 347 | [Match Substring After Replacement](./LeetCode/Hard/Match%20Substring%20After%20Replacement) | [LeetCode](https://leetcode.com/problems/match-substring-after-replacement/) | Hard | 09 Dec 2026 | 08:58 am |
 | 348 | [Replace Elements in an Array](./LeetCode/Medium/Replace%20Elements%20in%20an%20Array) | [LeetCode](https://leetcode.com/problems/replace-elements-in-an-array/) | Medium | 10 Dec 2026 | 10:55 am |
 | 349 | [Shortest Cycle](./GeeksForGeeks/Hard/Shortest%20Cycle) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/shortest-cycle/1) | Hard | 10 Dec 2026 | 10:56 am |
+| 350 | [Subsequence After One Replacement](./LeetCode/Medium/Subsequence%20After%20One%20Replacement) | [LeetCode](https://leetcode.com/problems/subsequence-after-one-replacement/) | Medium | 11 Dec 2026 | 09:18 pm |
