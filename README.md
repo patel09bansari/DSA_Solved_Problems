@@ -351,3 +351,4 @@
 | 349 | [Shortest Cycle](./GeeksForGeeks/Hard/Shortest%20Cycle) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/shortest-cycle/1) | Hard | 10 Dec 2026 | 10:56 am |
 | 350 | [Subsequence After One Replacement](./LeetCode/Medium/Subsequence%20After%20One%20Replacement) | [LeetCode](https://leetcode.com/problems/subsequence-after-one-replacement/) | Medium | 11 Dec 2026 | 09:18 pm |
 | 351 | [Graph Diameter](./GeeksForGeeks/Medium/Graph%20Diameter) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/diameter-of-a-graph/1) | Medium | 11 Dec 2026 | 09:19 pm |
+| 352 | [Minimum Height Roots](./GeeksForGeeks/Medium/Minimum%20Height%20Roots) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/minimum-height-roots/1) | Medium | 12 Dec 2026 | 07:23 pm |
