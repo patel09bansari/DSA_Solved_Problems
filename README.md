@@ -354,3 +354,4 @@
 | 352 | [Minimum Height Roots](./GeeksForGeeks/Medium/Minimum%20Height%20Roots) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/minimum-height-roots/1) | Medium | 12 Dec 2026 | 07:23 pm |
 | 353 | [Maximum Product of Three Elements After One Replacement](./LeetCode/Medium/Maximum%20Product%20of%20Three%20Elements%20After%20One%20Replacement) | [LeetCode](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | Medium | 12 Dec 2026 | 07:23 pm |
 | 354 | [Replace All Digits with Characters](./LeetCode/Easy/Replace%20All%20Digits%20with%20Characters) | [LeetCode](https://leetcode.com/problems/replace-all-digits-with-characters/) | Easy | 13 Dec 2026 | 11:24 pm |
+| 355 | [Longest Cycle in Special Graph](./GeeksForGeeks/Hard/Longest%20Cycle%20in%20Special%20Graph) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/length-of-longest-cycle-in-a-graph/1) | Hard | 13 Dec 2026 | 11:25 pm |
