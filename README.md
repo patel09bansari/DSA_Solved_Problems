@@ -353,3 +353,4 @@
 | 351 | [Graph Diameter](./GeeksForGeeks/Medium/Graph%20Diameter) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/diameter-of-a-graph/1) | Medium | 11 Dec 2026 | 09:19 pm |
 | 352 | [Minimum Height Roots](./GeeksForGeeks/Medium/Minimum%20Height%20Roots) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/minimum-height-roots/1) | Medium | 12 Dec 2026 | 07:23 pm |
 | 353 | [Maximum Product of Three Elements After One Replacement](./LeetCode/Medium/Maximum%20Product%20of%20Three%20Elements%20After%20One%20Replacement) | [LeetCode](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | Medium | 12 Dec 2026 | 07:23 pm |
+| 354 | [Replace All Digits with Characters](./LeetCode/Easy/Replace%20All%20Digits%20with%20Characters) | [LeetCode](https://leetcode.com/problems/replace-all-digits-with-characters/) | Easy | 13 Dec 2026 | 11:24 pm |
