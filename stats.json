@@ -1,13 +1,13 @@
 {
-  "totalSolved": 356,
+  "totalSolved": 357,
   "currentStreak": 10,
   "maxStreak": 64,
   "lastSyncDate": "2026-12-14",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 122,
     "medium": 159,
-    "hard": 55,
+    "hard": 56,
     "basic": 20
   },
   "syncedProblems": {
@@ -366,7 +366,8 @@
     "LeetCode_Maximum_Product_of_Three_Elements_After_One_Replacement": true,
     "LeetCode_Replace_All_Digits_with_Characters": true,
     "GeeksForGeeks_Longest_Cycle_in_Special_Graph": true,
-    "GeeksForGeeks_Reachable_Rooms": true
+    "GeeksForGeeks_Reachable_Rooms": true,
+    "LeetCode_Count_Fertile_Pyramids_in_a_Land": true
   },
   "activityHistory": {
     "2026-08-04": 34,
@@ -496,9 +497,10 @@
     "2026-12-11": 2,
     "2026-12-12": 2,
     "2026-12-13": 2,
-    "2026-12-14": 1
+    "2026-12-14": 2
   },
   "todayProblems": [
-    "Reachable Rooms"
+    "Reachable Rooms",
+    "Count Fertile Pyramids in a Land"
   ]
 }
