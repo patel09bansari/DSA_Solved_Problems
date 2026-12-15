@@ -357,3 +357,4 @@
 | 355 | [Longest Cycle in Special Graph](./GeeksForGeeks/Hard/Longest%20Cycle%20in%20Special%20Graph) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/length-of-longest-cycle-in-a-graph/1) | Hard | 13 Dec 2026 | 11:25 pm |
 | 356 | [Reachable Rooms](./GeeksForGeeks/Hard/Reachable%20Rooms) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/kill-captain-america0228/1) | Hard | 14 Dec 2026 | 10:35 am |
 | 357 | [Count Fertile Pyramids in a Land](./LeetCode/Hard/Count%20Fertile%20Pyramids%20in%20a%20Land) | [LeetCode](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) | Hard | 14 Dec 2026 | 10:35 am |
+| 358 | [Level of Node](./GeeksForGeeks/Medium/Level%20of%20Node) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/level-of-nodes-1587115620/1) | Medium | 15 Dec 2026 | 11:21 am |
