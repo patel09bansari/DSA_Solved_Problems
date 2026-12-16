@@ -359,3 +359,4 @@
 | 357 | [Count Fertile Pyramids in a Land](./LeetCode/Hard/Count%20Fertile%20Pyramids%20in%20a%20Land) | [LeetCode](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) | Hard | 14 Dec 2026 | 10:35 am |
 | 358 | [Level of Node](./GeeksForGeeks/Medium/Level%20of%20Node) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/level-of-nodes-1587115620/1) | Medium | 15 Dec 2026 | 11:21 am |
 | 359 | [Find All Groups of Farmland](./LeetCode/Medium/Find%20All%20Groups%20of%20Farmland) | [LeetCode](https://leetcode.com/problems/find-all-groups-of-farmland/) | Medium | 15 Dec 2026 | 11:21 am |
+| 360 | [Euler Circuit and Path](./GeeksForGeeks/Medium/Euler%20Circuit%20and%20Path) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/euler-circuit-and-path/1) | Medium | 16 Dec 2026 | 09:36 pm |
