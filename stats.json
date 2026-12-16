@@ -1,12 +1,12 @@
 {
-  "totalSolved": 360,
+  "totalSolved": 361,
   "currentStreak": 12,
   "maxStreak": 64,
   "lastSyncDate": "2026-12-16",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 122,
-    "medium": 162,
+    "medium": 163,
     "hard": 56,
     "basic": 20
   },
@@ -370,7 +370,8 @@
     "LeetCode_Count_Fertile_Pyramids_in_a_Land": true,
     "GeeksForGeeks_Level_of_Node": true,
     "LeetCode_Find_All_Groups_of_Farmland": true,
-    "GeeksForGeeks_Euler_Circuit_and_Path": true
+    "GeeksForGeeks_Euler_Circuit_and_Path": true,
+    "LeetCode_Longest_Non-Decreasing_Subarray_After_Replacing_at_Most_One_Element": true
   },
   "activityHistory": {
     "2026-08-04": 34,
@@ -502,9 +503,10 @@
     "2026-12-13": 2,
     "2026-12-14": 2,
     "2026-12-15": 2,
-    "2026-12-16": 1
+    "2026-12-16": 2
   },
   "todayProblems": [
-    "Euler Circuit and Path"
+    "Euler Circuit and Path",
+    "Longest Non-Decreasing Subarray After Replacing at Most One Element"
   ]
 }

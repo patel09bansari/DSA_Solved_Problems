@@ -360,3 +360,4 @@
 | 358 | [Level of Node](./GeeksForGeeks/Medium/Level%20of%20Node) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/level-of-nodes-1587115620/1) | Medium | 15 Dec 2026 | 11:21 am |
 | 359 | [Find All Groups of Farmland](./LeetCode/Medium/Find%20All%20Groups%20of%20Farmland) | [LeetCode](https://leetcode.com/problems/find-all-groups-of-farmland/) | Medium | 15 Dec 2026 | 11:21 am |
 | 360 | [Euler Circuit and Path](./GeeksForGeeks/Medium/Euler%20Circuit%20and%20Path) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/euler-circuit-and-path/1) | Medium | 16 Dec 2026 | 09:36 pm |
+| 361 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](./LeetCode/Medium/Longest%20Non-Decreasing%20Subarray%20After%20Replacing%20at%20Most%20One%20Element) | [LeetCode](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium | 16 Dec 2026 | 09:37 pm |
