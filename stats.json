@@ -1,12 +1,12 @@
 {
-  "totalSolved": 361,
-  "currentStreak": 12,
+  "totalSolved": 362,
+  "currentStreak": 13,
   "maxStreak": 64,
-  "lastSyncDate": "2026-12-16",
-  "todayCount": 2,
+  "lastSyncDate": "2026-12-17",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 122,
-    "medium": 163,
+    "medium": 164,
     "hard": 56,
     "basic": 20
   },
@@ -371,7 +371,8 @@
     "GeeksForGeeks_Level_of_Node": true,
     "LeetCode_Find_All_Groups_of_Farmland": true,
     "GeeksForGeeks_Euler_Circuit_and_Path": true,
-    "LeetCode_Longest_Non-Decreasing_Subarray_After_Replacing_at_Most_One_Element": true
+    "LeetCode_Longest_Non-Decreasing_Subarray_After_Replacing_at_Most_One_Element": true,
+    "GeeksForGeeks_Graph_is_Tree_or_Not": true
   },
   "activityHistory": {
     "2026-08-04": 34,
@@ -503,10 +504,10 @@
     "2026-12-13": 2,
     "2026-12-14": 2,
     "2026-12-15": 2,
-    "2026-12-16": 2
+    "2026-12-16": 2,
+    "2026-12-17": 1
   },
   "todayProblems": [
-    "Euler Circuit and Path",
-    "Longest Non-Decreasing Subarray After Replacing at Most One Element"
+    "Graph is Tree or Not"
   ]
 }

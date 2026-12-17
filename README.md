@@ -361,3 +361,4 @@
 | 359 | [Find All Groups of Farmland](./LeetCode/Medium/Find%20All%20Groups%20of%20Farmland) | [LeetCode](https://leetcode.com/problems/find-all-groups-of-farmland/) | Medium | 15 Dec 2026 | 11:21 am |
 | 360 | [Euler Circuit and Path](./GeeksForGeeks/Medium/Euler%20Circuit%20and%20Path) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/euler-circuit-and-path/1) | Medium | 16 Dec 2026 | 09:36 pm |
 | 361 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](./LeetCode/Medium/Longest%20Non-Decreasing%20Subarray%20After%20Replacing%20at%20Most%20One%20Element) | [LeetCode](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium | 16 Dec 2026 | 09:37 pm |
+| 362 | [Graph is Tree or Not](./GeeksForGeeks/Medium/Graph%20is%20Tree%20or%20Not) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/is-it-a-tree/1) | Medium | 17 Dec 2026 | 08:53 pm |
