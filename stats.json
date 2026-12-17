@@ -1,12 +1,12 @@
 {
-  "totalSolved": 362,
+  "totalSolved": 363,
   "currentStreak": 13,
   "maxStreak": 64,
   "lastSyncDate": "2026-12-17",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 122,
-    "medium": 164,
+    "medium": 165,
     "hard": 56,
     "basic": 20
   },
@@ -372,7 +372,8 @@
     "LeetCode_Find_All_Groups_of_Farmland": true,
     "GeeksForGeeks_Euler_Circuit_and_Path": true,
     "LeetCode_Longest_Non-Decreasing_Subarray_After_Replacing_at_Most_One_Element": true,
-    "GeeksForGeeks_Graph_is_Tree_or_Not": true
+    "GeeksForGeeks_Graph_is_Tree_or_Not": true,
+    "LeetCode_Longest_Arithmetic_Sequence_After_Changing_At_Most_One_Element": true
   },
   "activityHistory": {
     "2026-08-04": 34,
@@ -505,9 +506,10 @@
     "2026-12-14": 2,
     "2026-12-15": 2,
     "2026-12-16": 2,
-    "2026-12-17": 1
+    "2026-12-17": 2
   },
   "todayProblems": [
-    "Graph is Tree or Not"
+    "Graph is Tree or Not",
+    "Longest Arithmetic Sequence After Changing At Most One Element"
   ]
 }
