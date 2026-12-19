@@ -1,12 +1,12 @@
 {
-  "totalSolved": 365,
-  "currentStreak": 14,
+  "totalSolved": 366,
+  "currentStreak": 15,
   "maxStreak": 64,
-  "lastSyncDate": "2026-12-18",
-  "todayCount": 2,
+  "lastSyncDate": "2026-12-19",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 122,
-    "medium": 166,
+    "medium": 167,
     "hard": 57,
     "basic": 20
   },
@@ -375,7 +375,8 @@
     "GeeksForGeeks_Graph_is_Tree_or_Not": true,
     "LeetCode_Longest_Arithmetic_Sequence_After_Changing_At_Most_One_Element": true,
     "GeeksForGeeks_Shortest_Path_from_Source_to_Destination": true,
-    "LeetCode_Minimum_Cost_to_Divide_Array_Into_Subarrays": true
+    "LeetCode_Minimum_Cost_to_Divide_Array_Into_Subarrays": true,
+    "GeeksForGeeks_Minimize_the_Heights": true
   },
   "activityHistory": {
     "2026-08-04": 34,
@@ -509,10 +510,10 @@
     "2026-12-15": 2,
     "2026-12-16": 2,
     "2026-12-17": 2,
-    "2026-12-18": 2
+    "2026-12-18": 2,
+    "2026-12-19": 1
   },
   "todayProblems": [
-    "Shortest Path from Source to Destination",
-    "Minimum Cost to Divide Array Into Subarrays"
+    "Minimize the Heights"
   ]
 }
