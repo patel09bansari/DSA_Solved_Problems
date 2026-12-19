@@ -366,3 +366,4 @@
 | 364 | [Shortest Path from Source to Destination](./GeeksForGeeks/Medium/Shortest%20Path%20from%20Source%20to%20Destination) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/shortest-path-in-weighted-undirected-graph/1) | Medium | 18 Dec 2026 | 12:16 pm |
 | 365 | [Minimum Cost to Divide Array Into Subarrays](./LeetCode/Hard/Minimum%20Cost%20to%20Divide%20Array%20Into%20Subarrays) | [LeetCode](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/) | Hard | 18 Dec 2026 | 12:16 pm |
 | 366 | [Minimize the Heights](./GeeksForGeeks/Medium/Minimize%20the%20Heights) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/minimize-the-heights3351/1) | Medium | 19 Dec 2026 | 05:18 pm |
+| 367 | [Check If String Is a Prefix of Array](./LeetCode/Easy/Check%20If%20String%20Is%20a%20Prefix%20of%20Array) | [LeetCode](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | Easy | 19 Dec 2026 | 05:20 pm |
