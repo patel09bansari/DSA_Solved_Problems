@@ -1,12 +1,12 @@
 {
-  "totalSolved": 367,
-  "currentStreak": 15,
+  "totalSolved": 368,
+  "currentStreak": 16,
   "maxStreak": 64,
-  "lastSyncDate": "2026-12-19",
-  "todayCount": 2,
+  "lastSyncDate": "2026-12-20",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 123,
-    "medium": 167,
+    "medium": 168,
     "hard": 57,
     "basic": 20
   },
@@ -377,7 +377,8 @@
     "GeeksForGeeks_Shortest_Path_from_Source_to_Destination": true,
     "LeetCode_Minimum_Cost_to_Divide_Array_Into_Subarrays": true,
     "GeeksForGeeks_Minimize_the_Heights": true,
-    "LeetCode_Check_If_String_Is_a_Prefix_of_Array": true
+    "LeetCode_Check_If_String_Is_a_Prefix_of_Array": true,
+    "GeeksForGeeks_Longest_Common_Substring": true
   },
   "activityHistory": {
     "2026-08-04": 34,
@@ -512,10 +513,10 @@
     "2026-12-16": 2,
     "2026-12-17": 2,
     "2026-12-18": 2,
-    "2026-12-19": 2
+    "2026-12-19": 2,
+    "2026-12-20": 1
   },
   "todayProblems": [
-    "Minimize the Heights",
-    "Check If String Is a Prefix of Array"
+    "Longest Common Substring"
   ]
 }

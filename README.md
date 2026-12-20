@@ -367,3 +367,4 @@
 | 365 | [Minimum Cost to Divide Array Into Subarrays](./LeetCode/Hard/Minimum%20Cost%20to%20Divide%20Array%20Into%20Subarrays) | [LeetCode](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/) | Hard | 18 Dec 2026 | 12:16 pm |
 | 366 | [Minimize the Heights](./GeeksForGeeks/Medium/Minimize%20the%20Heights) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/minimize-the-heights3351/1) | Medium | 19 Dec 2026 | 05:18 pm |
 | 367 | [Check If String Is a Prefix of Array](./LeetCode/Easy/Check%20If%20String%20Is%20a%20Prefix%20of%20Array) | [LeetCode](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | Easy | 19 Dec 2026 | 05:20 pm |
+| 368 | [Longest Common Substring](./GeeksForGeeks/Medium/Longest%20Common%20Substring) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/longest-common-substring1452/1) | Medium | 20 Dec 2026 | 09:32 am |
