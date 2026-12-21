@@ -369,3 +369,4 @@
 | 367 | [Check If String Is a Prefix of Array](./LeetCode/Easy/Check%20If%20String%20Is%20a%20Prefix%20of%20Array) | [LeetCode](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | Easy | 19 Dec 2026 | 05:20 pm |
 | 368 | [Longest Common Substring](./GeeksForGeeks/Medium/Longest%20Common%20Substring) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/longest-common-substring1452/1) | Medium | 20 Dec 2026 | 09:32 am |
 | 369 | [Sum of Subarray Ranges](./LeetCode/Medium/Sum%20of%20Subarray%20Ranges) | [LeetCode](https://leetcode.com/problems/sum-of-subarray-ranges/) | Medium | 20 Dec 2026 | 09:33 am |
+| 370 | [Sum Of Digits](./GeeksForGeeks/Easy/Sum%20Of%20Digits) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/sum-of-digits1742/1) | Easy | 21 Dec 2026 | 09:43 am |
