@@ -371,3 +371,4 @@
 | 369 | [Sum of Subarray Ranges](./LeetCode/Medium/Sum%20of%20Subarray%20Ranges) | [LeetCode](https://leetcode.com/problems/sum-of-subarray-ranges/) | Medium | 20 Dec 2026 | 09:33 am |
 | 370 | [Sum Of Digits](./GeeksForGeeks/Easy/Sum%20Of%20Digits) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/sum-of-digits1742/1) | Easy | 21 Dec 2026 | 09:43 am |
 | 371 | [Original Array from Prefix Sums](./GeeksForGeeks/Easy/Original%20Array%20from%20Prefix%20Sums) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/original-array-from-prefix-sums/1) | Easy | 21 Dec 2026 | 05:01 pm |
+| 372 | [Check if an Original String Exists Given Two Encoded Strings](./LeetCode/Hard/Check%20if%20an%20Original%20String%20Exists%20Given%20Two%20Encoded%20Strings) | [LeetCode](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/) | Hard | 21 Dec 2026 | 05:02 pm |
