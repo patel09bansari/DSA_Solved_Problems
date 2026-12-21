@@ -1,14 +1,14 @@
 {
-  "totalSolved": 372,
+  "totalSolved": 373,
   "currentStreak": 17,
   "maxStreak": 64,
   "lastSyncDate": "2026-12-21",
-  "todayCount": 3,
+  "todayCount": 4,
   "difficultyCounts": {
     "easy": 125,
     "medium": 169,
     "hard": 58,
-    "basic": 20
+    "basic": 21
   },
   "syncedProblems": {
     "LeetCode_Sum_of_Unique_Elements": true,
@@ -382,7 +382,8 @@
     "LeetCode_Sum_of_Subarray_Ranges": true,
     "GeeksForGeeks_Sum_Of_Digits": true,
     "GeeksForGeeks_Original_Array_from_Prefix_Sums": true,
-    "LeetCode_Check_if_an_Original_String_Exists_Given_Two_Encoded_Strings": true
+    "LeetCode_Check_if_an_Original_String_Exists_Given_Two_Encoded_Strings": true,
+    "GeeksForGeeks_Min_and_Max_in_Array": true
   },
   "activityHistory": {
     "2026-08-04": 34,
@@ -519,11 +520,12 @@
     "2026-12-18": 2,
     "2026-12-19": 2,
     "2026-12-20": 2,
-    "2026-12-21": 3
+    "2026-12-21": 4
   },
   "todayProblems": [
     "Sum Of Digits",
     "Original Array from Prefix Sums",
-    "Check if an Original String Exists Given Two Encoded Strings"
+    "Check if an Original String Exists Given Two Encoded Strings",
+    "Min and Max in Array"
   ]
 }
