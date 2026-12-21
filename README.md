@@ -373,3 +373,4 @@
 | 371 | [Original Array from Prefix Sums](./GeeksForGeeks/Easy/Original%20Array%20from%20Prefix%20Sums) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/original-array-from-prefix-sums/1) | Easy | 21 Dec 2026 | 05:01 pm |
 | 372 | [Check if an Original String Exists Given Two Encoded Strings](./LeetCode/Hard/Check%20if%20an%20Original%20String%20Exists%20Given%20Two%20Encoded%20Strings) | [LeetCode](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/) | Hard | 21 Dec 2026 | 05:02 pm |
 | 373 | [Min and Max in Array](./GeeksForGeeks/Basic/Min%20and%20Max%20in%20Array) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/find-minimum-and-maximum-element-in-an-array4428/1) | Basic | 21 Dec 2026 | 05:03 pm |
+| 374 | [Reverse String](./LeetCode/Easy/Reverse%20String) | [LeetCode](https://leetcode.com/problems/reverse-string/) | Easy | 21 Dec 2026 | 05:07 pm |
