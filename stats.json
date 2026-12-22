@@ -1,12 +1,12 @@
 {
-  "totalSolved": 375,
+  "totalSolved": 376,
   "currentStreak": 18,
   "maxStreak": 64,
   "lastSyncDate": "2026-12-22",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 126,
-    "medium": 170,
+    "medium": 171,
     "hard": 58,
     "basic": 21
   },
@@ -385,7 +385,8 @@
     "LeetCode_Check_if_an_Original_String_Exists_Given_Two_Encoded_Strings": true,
     "GeeksForGeeks_Min_and_Max_in_Array": true,
     "LeetCode_Reverse_String": true,
-    "LeetCode_Subsets": true
+    "LeetCode_Subsets": true,
+    "LeetCode_Combination_Sum": true
   },
   "activityHistory": {
     "2026-08-04": 34,
@@ -523,9 +524,10 @@
     "2026-12-19": 2,
     "2026-12-20": 2,
     "2026-12-21": 5,
-    "2026-12-22": 1
+    "2026-12-22": 2
   },
   "todayProblems": [
-    "Subsets"
+    "Subsets",
+    "Combination Sum"
   ]
 }
