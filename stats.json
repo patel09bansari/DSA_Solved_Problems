@@ -1,11 +1,11 @@
 {
-  "totalSolved": 378,
-  "currentStreak": 18,
+  "totalSolved": 379,
+  "currentStreak": 19,
   "maxStreak": 64,
-  "lastSyncDate": "2026-12-22",
-  "todayCount": 4,
+  "lastSyncDate": "2026-12-23",
+  "todayCount": 1,
   "difficultyCounts": {
-    "easy": 128,
+    "easy": 129,
     "medium": 171,
     "hard": 58,
     "basic": 21
@@ -388,7 +388,8 @@
     "LeetCode_Subsets": true,
     "LeetCode_Combination_Sum": true,
     "LeetCode_Minimum_Deletions_for_At_Most_K_Distinct_Characters": true,
-    "GeeksForGeeks_Total_Point_Counts_from_Intervals": true
+    "GeeksForGeeks_Total_Point_Counts_from_Intervals": true,
+    "GeeksForGeeks_Largest_Permutation_with_Corner_Insertions": true
   },
   "activityHistory": {
     "2026-08-04": 34,
@@ -526,12 +527,10 @@
     "2026-12-19": 2,
     "2026-12-20": 2,
     "2026-12-21": 5,
-    "2026-12-22": 4
+    "2026-12-22": 4,
+    "2026-12-23": 1
   },
   "todayProblems": [
-    "Subsets",
-    "Combination Sum",
-    "Minimum Deletions for At Most K Distinct Characters",
-    "Total Point Counts from Intervals"
+    "Largest Permutation with Corner Insertions"
   ]
 }

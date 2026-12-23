@@ -378,3 +378,4 @@
 | 376 | [Combination Sum](./LeetCode/Medium/Combination%20Sum) | [LeetCode](https://leetcode.com/problems/combination-sum/) | Medium | 22 Dec 2026 | 05:23 pm |
 | 377 | [Minimum Deletions for At Most K Distinct Characters](./LeetCode/Easy/Minimum%20Deletions%20for%20At%20Most%20K%20Distinct%20Characters) | [LeetCode](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | Easy | 22 Dec 2026 | 05:24 pm |
 | 378 | [Total Point Counts from Intervals](./GeeksForGeeks/Easy/Total%20Point%20Counts%20from%20Intervals) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/total-point-counts-from-intervals/1) | Easy | 22 Dec 2026 | 05:25 pm |
+| 379 | [Largest Permutation with Corner Insertions](./GeeksForGeeks/Easy/Largest%20Permutation%20with%20Corner%20Insertions) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/lexicographically-largest-permutation/1) | Easy | 23 Dec 2026 | 09:47 am |
