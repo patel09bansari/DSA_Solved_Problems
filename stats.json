@@ -1,12 +1,12 @@
 {
-  "totalSolved": 381,
+  "totalSolved": 382,
   "currentStreak": 20,
   "maxStreak": 64,
   "lastSyncDate": "2026-12-24",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 129,
-    "medium": 172,
+    "medium": 173,
     "hard": 59,
     "basic": 21
   },
@@ -391,7 +391,8 @@
     "GeeksForGeeks_Total_Point_Counts_from_Intervals": true,
     "GeeksForGeeks_Largest_Permutation_with_Corner_Insertions": true,
     "LeetCode_Total_Appeal_of_A_String": true,
-    "GeeksForGeeks_Longest_Equal_Subarray_with_K_Increments": true
+    "GeeksForGeeks_Longest_Equal_Subarray_with_K_Increments": true,
+    "LeetCode_Bulb_Switcher": true
   },
   "activityHistory": {
     "2026-08-04": 34,
@@ -531,9 +532,10 @@
     "2026-12-21": 5,
     "2026-12-22": 4,
     "2026-12-23": 2,
-    "2026-12-24": 1
+    "2026-12-24": 2
   },
   "todayProblems": [
-    "Longest Equal Subarray with K Increments"
+    "Longest Equal Subarray with K Increments",
+    "Bulb Switcher"
   ]
 }

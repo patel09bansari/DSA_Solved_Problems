@@ -381,3 +381,4 @@
 | 379 | [Largest Permutation with Corner Insertions](./GeeksForGeeks/Easy/Largest%20Permutation%20with%20Corner%20Insertions) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/lexicographically-largest-permutation/1) | Easy | 23 Dec 2026 | 09:47 am |
 | 380 | [Total Appeal of A String](./LeetCode/Hard/Total%20Appeal%20of%20A%20String) | [LeetCode](https://leetcode.com/problems/total-appeal-of-a-string/) | Hard | 23 Dec 2026 | 09:47 am |
 | 381 | [Longest Equal Subarray with K Increments](./GeeksForGeeks/Medium/Longest%20Equal%20Subarray%20with%20K%20Increments) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/longest-equal-subarray-with-at-most-k-increments/1) | Medium | 24 Dec 2026 | 10:43 am |
+| 382 | [Bulb Switcher](./LeetCode/Medium/Bulb%20Switcher) | [LeetCode](https://leetcode.com/problems/bulb-switcher/) | Medium | 24 Dec 2026 | 10:43 am |
