@@ -382,3 +382,4 @@
 | 380 | [Total Appeal of A String](./LeetCode/Hard/Total%20Appeal%20of%20A%20String) | [LeetCode](https://leetcode.com/problems/total-appeal-of-a-string/) | Hard | 23 Dec 2026 | 09:47 am |
 | 381 | [Longest Equal Subarray with K Increments](./GeeksForGeeks/Medium/Longest%20Equal%20Subarray%20with%20K%20Increments) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/longest-equal-subarray-with-at-most-k-increments/1) | Medium | 24 Dec 2026 | 10:43 am |
 | 382 | [Bulb Switcher](./LeetCode/Medium/Bulb%20Switcher) | [LeetCode](https://leetcode.com/problems/bulb-switcher/) | Medium | 24 Dec 2026 | 10:43 am |
+| 383 | [Nth Term of Product Sequence](./GeeksForGeeks/Medium/Nth%20Term%20of%20Product%20Sequence) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/nth-term-in-product-of-previous-k-terms-series/1) | Medium | 25 Dec 2026 | 10:27 am |
