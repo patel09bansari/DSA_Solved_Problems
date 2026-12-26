@@ -384,3 +384,4 @@
 | 382 | [Bulb Switcher](./LeetCode/Medium/Bulb%20Switcher) | [LeetCode](https://leetcode.com/problems/bulb-switcher/) | Medium | 24 Dec 2026 | 10:43 am |
 | 383 | [Nth Term of Product Sequence](./GeeksForGeeks/Medium/Nth%20Term%20of%20Product%20Sequence) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/nth-term-in-product-of-previous-k-terms-series/1) | Medium | 25 Dec 2026 | 10:27 am |
 | 384 | [Bulb Switcher II](./LeetCode/Medium/Bulb%20Switcher%20II) | [LeetCode](https://leetcode.com/problems/bulb-switcher-ii/) | Medium | 25 Dec 2026 | 10:28 am |
+| 385 | [Toggle Light Bulbs](./LeetCode/Easy/Toggle%20Light%20Bulbs) | [LeetCode](https://leetcode.com/problems/toggle-light-bulbs/) | Easy | 26 Dec 2026 | 08:47 am |
