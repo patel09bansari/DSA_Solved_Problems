@@ -1,12 +1,12 @@
 {
-  "totalSolved": 385,
+  "totalSolved": 386,
   "currentStreak": 22,
   "maxStreak": 64,
   "lastSyncDate": "2026-12-26",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 130,
-    "medium": 175,
+    "medium": 176,
     "hard": 59,
     "basic": 21
   },
@@ -395,7 +395,8 @@
     "LeetCode_Bulb_Switcher": true,
     "GeeksForGeeks_Nth_Term_of_Product_Sequence": true,
     "LeetCode_Bulb_Switcher_II": true,
-    "LeetCode_Toggle_Light_Bulbs": true
+    "LeetCode_Toggle_Light_Bulbs": true,
+    "GeeksForGeeks_Minimum_Deques_to_Sort_Array": true
   },
   "activityHistory": {
     "2026-08-04": 34,
@@ -537,9 +538,10 @@
     "2026-12-23": 2,
     "2026-12-24": 2,
     "2026-12-25": 2,
-    "2026-12-26": 1
+    "2026-12-26": 2
   },
   "todayProblems": [
-    "Toggle Light Bulbs"
+    "Toggle Light Bulbs",
+    "Minimum Deques to Sort Array"
   ]
 }
