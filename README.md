@@ -387,3 +387,4 @@
 | 385 | [Toggle Light Bulbs](./LeetCode/Easy/Toggle%20Light%20Bulbs) | [LeetCode](https://leetcode.com/problems/toggle-light-bulbs/) | Easy | 26 Dec 2026 | 08:47 am |
 | 386 | [Minimum Deques to Sort Array](./GeeksForGeeks/Medium/Minimum%20Deques%20to%20Sort%20Array) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/minimum-deques-to-sort-an-array/1) | Medium | 26 Dec 2026 | 08:48 am |
 | 387 | [Lexicographically Largest Bitonic Sequence](./GeeksForGeeks/Easy/Lexicographically%20Largest%20Bitonic%20Sequence) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/lexicographically-largest-bitonic-sequence--104046/1) | Easy | 27 Dec 2026 | 09:58 am |
+| 388 | [Traffic Signal Color](./LeetCode/Easy/Traffic%20Signal%20Color) | [LeetCode](https://leetcode.com/problems/traffic-signal-color/) | Easy | 27 Dec 2026 | 09:59 am |
