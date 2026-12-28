@@ -1,12 +1,12 @@
 {
-  "totalSolved": 389,
+  "totalSolved": 390,
   "currentStreak": 24,
   "maxStreak": 64,
   "lastSyncDate": "2026-12-28",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 132,
-    "medium": 177,
+    "medium": 178,
     "hard": 59,
     "basic": 21
   },
@@ -399,7 +399,8 @@
     "GeeksForGeeks_Minimum_Deques_to_Sort_Array": true,
     "GeeksForGeeks_Lexicographically_Largest_Bitonic_Sequence": true,
     "LeetCode_Traffic_Signal_Color": true,
-    "GeeksForGeeks_Tower_Of_Hanoi": true
+    "GeeksForGeeks_Tower_Of_Hanoi": true,
+    "GeeksForGeeks_Quick_Sort": true
   },
   "activityHistory": {
     "2026-08-04": 34,
@@ -543,9 +544,10 @@
     "2026-12-25": 2,
     "2026-12-26": 2,
     "2026-12-27": 2,
-    "2026-12-28": 1
+    "2026-12-28": 2
   },
   "todayProblems": [
-    "Tower Of Hanoi"
+    "Tower Of Hanoi",
+    "Quick Sort"
   ]
 }
