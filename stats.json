@@ -1,12 +1,12 @@
 {
-  "totalSolved": 391,
+  "totalSolved": 392,
   "currentStreak": 24,
   "maxStreak": 64,
   "lastSyncDate": "2026-12-28",
-  "todayCount": 3,
+  "todayCount": 4,
   "difficultyCounts": {
     "easy": 132,
-    "medium": 179,
+    "medium": 180,
     "hard": 59,
     "basic": 21
   },
@@ -401,7 +401,8 @@
     "LeetCode_Traffic_Signal_Color": true,
     "GeeksForGeeks_Tower_Of_Hanoi": true,
     "GeeksForGeeks_Quick_Sort": true,
-    "GeeksForGeeks_Sum_of_Subarray_Ranges": true
+    "GeeksForGeeks_Sum_of_Subarray_Ranges": true,
+    "LeetCode_Minimum_Lights_to_Illuminate_a_Road": true
   },
   "activityHistory": {
     "2026-08-04": 34,
@@ -545,11 +546,12 @@
     "2026-12-25": 2,
     "2026-12-26": 2,
     "2026-12-27": 2,
-    "2026-12-28": 3
+    "2026-12-28": 4
   },
   "todayProblems": [
     "Tower Of Hanoi",
     "Quick Sort",
-    "Sum of Subarray Ranges"
+    "Sum of Subarray Ranges",
+    "Minimum Lights to Illuminate a Road"
   ]
 }

@@ -390,3 +390,4 @@
 | 388 | [Traffic Signal Color](./LeetCode/Easy/Traffic%20Signal%20Color) | [LeetCode](https://leetcode.com/problems/traffic-signal-color/) | Easy | 27 Dec 2026 | 09:59 am |
 | 389 | [Tower Of Hanoi](./GeeksForGeeks/Medium/Tower%20Of%20Hanoi) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/tower-of-hanoi-1587115621/1) | Medium | 28 Dec 2026 | 08:49 am |
 | 390 | [Quick Sort](./GeeksForGeeks/Medium/Quick%20Sort) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/quick-sort/1) | Medium | 28 Dec 2026 | 10:09 am |
+| 391 | [Minimum Lights to Illuminate a Road](./LeetCode/Medium/Minimum%20Lights%20to%20Illuminate%20a%20Road) | [LeetCode](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | Medium | 28 Dec 2026 | 08:22 pm |
