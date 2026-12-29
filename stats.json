@@ -1,12 +1,12 @@
 {
-  "totalSolved": 399,
+  "totalSolved": 400,
   "currentStreak": 25,
   "maxStreak": 64,
   "lastSyncDate": "2026-12-29",
-  "todayCount": 7,
+  "todayCount": 8,
   "difficultyCounts": {
     "easy": 136,
-    "medium": 180,
+    "medium": 181,
     "hard": 60,
     "basic": 23
   },
@@ -409,7 +409,8 @@
     "GeeksForGeeks_1_to_n_Without_Loop": true,
     "LeetCode_Subtract_the_Product_and_Sum_of_Digits_of_an_Integer": true,
     "LeetCode_Add_Digits": true,
-    "LeetCode_Number_of_Steps_to_Reduce_a_Number_to_Zero": true
+    "LeetCode_Number_of_Steps_to_Reduce_a_Number_to_Zero": true,
+    "LeetCode_Integer_Replacement": true
   },
   "activityHistory": {
     "2026-08-04": 34,
@@ -554,7 +555,7 @@
     "2026-12-26": 2,
     "2026-12-27": 2,
     "2026-12-28": 4,
-    "2026-12-29": 7
+    "2026-12-29": 8
   },
   "todayProblems": [
     "Minimum Subsets with Distinct",
@@ -563,6 +564,7 @@
     "1 to n Without Loop",
     "Subtract the Product and Sum of Digits of an Integer",
     "Add Digits",
-    "Number of Steps to Reduce a Number to Zero"
+    "Number of Steps to Reduce a Number to Zero",
+    "Integer Replacement"
   ]
 }

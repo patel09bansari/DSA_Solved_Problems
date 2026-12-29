@@ -398,3 +398,4 @@
 | 396 | [Subtract the Product and Sum of Digits of an Integer](./LeetCode/Easy/Subtract%20the%20Product%20and%20Sum%20of%20Digits%20of%20an%20Integer) | [LeetCode](https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy | 29 Dec 2026 | 08:45 pm |
 | 397 | [Add Digits](./LeetCode/Easy/Add%20Digits) | [LeetCode](https://leetcode.com/problems/add-digits/) | Easy | 29 Dec 2026 | 08:47 pm |
 | 398 | [Number of Steps to Reduce a Number to Zero](./LeetCode/Easy/Number%20of%20Steps%20to%20Reduce%20a%20Number%20to%20Zero) | [LeetCode](https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/) | Easy | 29 Dec 2026 | 08:57 pm |
+| 399 | [Integer Replacement](./LeetCode/Medium/Integer%20Replacement) | [LeetCode](https://leetcode.com/problems/integer-replacement/) | Medium | 29 Dec 2026 | 10:57 pm |
