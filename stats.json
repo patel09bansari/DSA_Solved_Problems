@@ -1,14 +1,14 @@
 {
-  "totalSolved": 395,
+  "totalSolved": 396,
   "currentStreak": 25,
   "maxStreak": 64,
   "lastSyncDate": "2026-12-29",
-  "todayCount": 3,
+  "todayCount": 4,
   "difficultyCounts": {
     "easy": 133,
     "medium": 180,
     "hard": 60,
-    "basic": 22
+    "basic": 23
   },
   "syncedProblems": {
     "LeetCode_Sum_of_Unique_Elements": true,
@@ -405,7 +405,8 @@
     "LeetCode_Minimum_Lights_to_Illuminate_a_Road": true,
     "GeeksForGeeks_Minimum_Subsets_with_Distinct": true,
     "LeetCode_Maximum_Profit_from_Valid_Topological_Order_in_DAG": true,
-    "GeeksForGeeks_Print_n_to_1_Without_Loop": true
+    "GeeksForGeeks_Print_n_to_1_Without_Loop": true,
+    "GeeksForGeeks_1_to_n_Without_Loop": true
   },
   "activityHistory": {
     "2026-08-04": 34,
@@ -550,11 +551,12 @@
     "2026-12-26": 2,
     "2026-12-27": 2,
     "2026-12-28": 4,
-    "2026-12-29": 3
+    "2026-12-29": 4
   },
   "todayProblems": [
     "Minimum Subsets with Distinct",
     "Maximum Profit from Valid Topological Order in DAG",
-    "Print n to 1 Without Loop"
+    "Print n to 1 Without Loop",
+    "1 to n Without Loop"
   ]
 }

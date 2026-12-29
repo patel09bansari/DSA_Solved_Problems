@@ -394,3 +394,4 @@
 | 392 | [Minimum Subsets with Distinct](./GeeksForGeeks/Easy/Minimum%20Subsets%20with%20Distinct) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/minimum-subsets-with-distinct-elements/1) | Easy | 29 Dec 2026 | 07:51 pm |
 | 393 | [Maximum Profit from Valid Topological Order in DAG](./LeetCode/Hard/Maximum%20Profit%20from%20Valid%20Topological%20Order%20in%20DAG) | [LeetCode](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/) | Hard | 29 Dec 2026 | 07:51 pm |
 | 394 | [Print n to 1 Without Loop](./GeeksForGeeks/Basic/Print%20n%20to%201%20Without%20Loop) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/print-n-to-1-without-loop/1) | Basic | 29 Dec 2026 | 07:52 pm |
+| 395 | [1 to n Without Loop](./GeeksForGeeks/Basic/1%20to%20n%20Without%20Loop) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/print-1-to-n-without-using-loops3621/1) | Basic | 29 Dec 2026 | 08:00 pm |
