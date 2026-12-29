@@ -391,3 +391,4 @@
 | 389 | [Tower Of Hanoi](./GeeksForGeeks/Medium/Tower%20Of%20Hanoi) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/tower-of-hanoi-1587115621/1) | Medium | 28 Dec 2026 | 08:49 am |
 | 390 | [Quick Sort](./GeeksForGeeks/Medium/Quick%20Sort) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/quick-sort/1) | Medium | 28 Dec 2026 | 10:09 am |
 | 391 | [Minimum Lights to Illuminate a Road](./LeetCode/Medium/Minimum%20Lights%20to%20Illuminate%20a%20Road) | [LeetCode](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | Medium | 28 Dec 2026 | 08:22 pm |
+| 392 | [Minimum Subsets with Distinct](./GeeksForGeeks/Easy/Minimum%20Subsets%20with%20Distinct) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/minimum-subsets-with-distinct-elements/1) | Easy | 29 Dec 2026 | 07:51 pm |
