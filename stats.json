@@ -1,11 +1,11 @@
 {
-  "totalSolved": 397,
+  "totalSolved": 398,
   "currentStreak": 25,
   "maxStreak": 64,
   "lastSyncDate": "2026-12-29",
-  "todayCount": 5,
+  "todayCount": 6,
   "difficultyCounts": {
-    "easy": 134,
+    "easy": 135,
     "medium": 180,
     "hard": 60,
     "basic": 23
@@ -407,7 +407,8 @@
     "LeetCode_Maximum_Profit_from_Valid_Topological_Order_in_DAG": true,
     "GeeksForGeeks_Print_n_to_1_Without_Loop": true,
     "GeeksForGeeks_1_to_n_Without_Loop": true,
-    "LeetCode_Subtract_the_Product_and_Sum_of_Digits_of_an_Integer": true
+    "LeetCode_Subtract_the_Product_and_Sum_of_Digits_of_an_Integer": true,
+    "LeetCode_Add_Digits": true
   },
   "activityHistory": {
     "2026-08-04": 34,
@@ -552,13 +553,14 @@
     "2026-12-26": 2,
     "2026-12-27": 2,
     "2026-12-28": 4,
-    "2026-12-29": 5
+    "2026-12-29": 6
   },
   "todayProblems": [
     "Minimum Subsets with Distinct",
     "Maximum Profit from Valid Topological Order in DAG",
     "Print n to 1 Without Loop",
     "1 to n Without Loop",
-    "Subtract the Product and Sum of Digits of an Integer"
+    "Subtract the Product and Sum of Digits of an Integer",
+    "Add Digits"
   ]
 }
