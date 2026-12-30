@@ -399,3 +399,4 @@
 | 397 | [Add Digits](./LeetCode/Easy/Add%20Digits) | [LeetCode](https://leetcode.com/problems/add-digits/) | Easy | 29 Dec 2026 | 08:47 pm |
 | 398 | [Number of Steps to Reduce a Number to Zero](./LeetCode/Easy/Number%20of%20Steps%20to%20Reduce%20a%20Number%20to%20Zero) | [LeetCode](https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/) | Easy | 29 Dec 2026 | 08:57 pm |
 | 399 | [Integer Replacement](./LeetCode/Medium/Integer%20Replacement) | [LeetCode](https://leetcode.com/problems/integer-replacement/) | Medium | 29 Dec 2026 | 10:57 pm |
+| 400 | [Kth Distinct String in an Array](./LeetCode/Easy/Kth%20Distinct%20String%20in%20an%20Array) | [LeetCode](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | Easy | 30 Dec 2026 | 06:40 pm |

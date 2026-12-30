@@ -1,11 +1,11 @@
 {
-  "totalSolved": 400,
-  "currentStreak": 25,
+  "totalSolved": 401,
+  "currentStreak": 26,
   "maxStreak": 64,
-  "lastSyncDate": "2026-12-29",
-  "todayCount": 8,
+  "lastSyncDate": "2026-12-30",
+  "todayCount": 1,
   "difficultyCounts": {
-    "easy": 136,
+    "easy": 137,
     "medium": 181,
     "hard": 60,
     "basic": 23
@@ -410,7 +410,8 @@
     "LeetCode_Subtract_the_Product_and_Sum_of_Digits_of_an_Integer": true,
     "LeetCode_Add_Digits": true,
     "LeetCode_Number_of_Steps_to_Reduce_a_Number_to_Zero": true,
-    "LeetCode_Integer_Replacement": true
+    "LeetCode_Integer_Replacement": true,
+    "LeetCode_Kth_Distinct_String_in_an_Array": true
   },
   "activityHistory": {
     "2026-08-04": 34,
@@ -555,16 +556,10 @@
     "2026-12-26": 2,
     "2026-12-27": 2,
     "2026-12-28": 4,
-    "2026-12-29": 8
+    "2026-12-29": 8,
+    "2026-12-30": 1
   },
   "todayProblems": [
-    "Minimum Subsets with Distinct",
-    "Maximum Profit from Valid Topological Order in DAG",
-    "Print n to 1 Without Loop",
-    "1 to n Without Loop",
-    "Subtract the Product and Sum of Digits of an Integer",
-    "Add Digits",
-    "Number of Steps to Reduce a Number to Zero",
-    "Integer Replacement"
+    "Kth Distinct String in an Array"
   ]
 }
