@@ -1,12 +1,12 @@
 {
-  "totalSolved": 401,
+  "totalSolved": 402,
   "currentStreak": 26,
   "maxStreak": 64,
   "lastSyncDate": "2026-12-30",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 137,
-    "medium": 181,
+    "medium": 182,
     "hard": 60,
     "basic": 23
   },
@@ -411,7 +411,8 @@
     "LeetCode_Add_Digits": true,
     "LeetCode_Number_of_Steps_to_Reduce_a_Number_to_Zero": true,
     "LeetCode_Integer_Replacement": true,
-    "LeetCode_Kth_Distinct_String_in_an_Array": true
+    "LeetCode_Kth_Distinct_String_in_an_Array": true,
+    "GeeksForGeeks_Bridge_and_Torch": true
   },
   "activityHistory": {
     "2026-08-04": 34,
@@ -557,9 +558,10 @@
     "2026-12-27": 2,
     "2026-12-28": 4,
     "2026-12-29": 8,
-    "2026-12-30": 1
+    "2026-12-30": 2
   },
   "todayProblems": [
-    "Kth Distinct String in an Array"
+    "Kth Distinct String in an Array",
+    "Bridge and Torch"
   ]
 }
