@@ -402,3 +402,4 @@
 | 400 | [Kth Distinct String in an Array](./LeetCode/Easy/Kth%20Distinct%20String%20in%20an%20Array) | [LeetCode](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | Easy | 30 Dec 2026 | 06:40 pm |
 | 401 | [Bridge and Torch](./GeeksForGeeks/Medium/Bridge%20and%20Torch) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/bridge-and-torch-problem/1) | Medium | 30 Dec 2026 | 06:40 pm |
 | 402 | [Initial Arrangement of Cards](./GeeksForGeeks/Medium/Initial%20Arrangement%20of%20Cards) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/card-rotation5834/1) | Medium | 31 Dec 2026 | 07:57 pm |
+| 403 | [Find Center of Star Graph](./LeetCode/Easy/Find%20Center%20of%20Star%20Graph) | [LeetCode](https://leetcode.com/problems/find-center-of-star-graph/) | Easy | 31 Dec 2026 | 07:58 pm |
