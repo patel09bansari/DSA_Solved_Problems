@@ -1,12 +1,12 @@
 {
-  "totalSolved": 405,
-  "currentStreak": 27,
+  "totalSolved": 406,
+  "currentStreak": 1,
   "maxStreak": 64,
-  "lastSyncDate": "2026-12-31",
-  "todayCount": 3,
+  "lastSyncDate": "2027-01-02",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 138,
-    "medium": 184,
+    "medium": 185,
     "hard": 60,
     "basic": 23
   },
@@ -415,7 +415,8 @@
     "GeeksForGeeks_Bridge_and_Torch": true,
     "GeeksForGeeks_Initial_Arrangement_of_Cards": true,
     "LeetCode_Find_Center_of_Star_Graph": true,
-    "LeetCode_Letter_Combinations_of_a_Phone_Number": true
+    "LeetCode_Letter_Combinations_of_a_Phone_Number": true,
+    "GeeksForGeeks_Subarrays_with_Max_in_Range": true
   },
   "activityHistory": {
     "2026-08-04": 34,
@@ -562,11 +563,10 @@
     "2026-12-28": 4,
     "2026-12-29": 8,
     "2026-12-30": 2,
-    "2026-12-31": 3
+    "2026-12-31": 3,
+    "2027-01-02": 1
   },
   "todayProblems": [
-    "Initial Arrangement of Cards",
-    "Find Center of Star Graph",
-    "Letter Combinations of a Phone Number"
+    "Subarrays with Max in Range"
   ]
 }

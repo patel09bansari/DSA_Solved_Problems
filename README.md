@@ -404,3 +404,4 @@
 | 402 | [Initial Arrangement of Cards](./GeeksForGeeks/Medium/Initial%20Arrangement%20of%20Cards) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/card-rotation5834/1) | Medium | 31 Dec 2026 | 07:57 pm |
 | 403 | [Find Center of Star Graph](./LeetCode/Easy/Find%20Center%20of%20Star%20Graph) | [LeetCode](https://leetcode.com/problems/find-center-of-star-graph/) | Easy | 31 Dec 2026 | 07:58 pm |
 | 404 | [Letter Combinations of a Phone Number](./LeetCode/Medium/Letter%20Combinations%20of%20a%20Phone%20Number) | [LeetCode](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | Medium | 31 Dec 2026 | 10:42 pm |
+| 405 | [Subarrays with Max in Range](./GeeksForGeeks/Medium/Subarrays%20with%20Max%20in%20Range) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/number-of-subarrays-with-maximum-values-in-given-range5949/1) | Medium | 02 Jan 2027 | 08:39 pm |
