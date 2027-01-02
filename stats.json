@@ -1,11 +1,11 @@
 {
-  "totalSolved": 406,
+  "totalSolved": 407,
   "currentStreak": 1,
   "maxStreak": 64,
   "lastSyncDate": "2027-01-02",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
-    "easy": 138,
+    "easy": 139,
     "medium": 185,
     "hard": 60,
     "basic": 23
@@ -416,7 +416,8 @@
     "GeeksForGeeks_Initial_Arrangement_of_Cards": true,
     "LeetCode_Find_Center_of_Star_Graph": true,
     "LeetCode_Letter_Combinations_of_a_Phone_Number": true,
-    "GeeksForGeeks_Subarrays_with_Max_in_Range": true
+    "GeeksForGeeks_Subarrays_with_Max_in_Range": true,
+    "LeetCode_Second_Largest_Digit_in_a_String": true
   },
   "activityHistory": {
     "2026-08-04": 34,
@@ -564,9 +565,10 @@
     "2026-12-29": 8,
     "2026-12-30": 2,
     "2026-12-31": 3,
-    "2027-01-02": 1
+    "2027-01-02": 2
   },
   "todayProblems": [
-    "Subarrays with Max in Range"
+    "Subarrays with Max in Range",
+    "Second Largest Digit in a String"
   ]
 }
